@@ -1,0 +1,2364 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8532485654360127133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2029724208322937628}
+  m_Layer: 0
+  m_Name: CollapsingCatwalks
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2029724208322937628
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8532485654360127133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 68.46706, y: -0.6274903, z: 0.55508995}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5256079550919117629}
+  - {fileID: 2854988790785762335}
+  - {fileID: 6791485312523241769}
+  - {fileID: 3092307601139899496}
+  - {fileID: 3285682732985651333}
+  - {fileID: 4482064322767506276}
+  - {fileID: 1941213536655848281}
+  - {fileID: 4918843816003286451}
+  - {fileID: 8990188480217469607}
+  - {fileID: 7129456286572042031}
+  - {fileID: 3341233606993805970}
+  - {fileID: 6989767153560277574}
+  - {fileID: 5980881479480481715}
+  - {fileID: 5536672257451018748}
+  - {fileID: 7108925826947404000}
+  - {fileID: 5828102590718310899}
+  - {fileID: 8309883311705392853}
+  - {fileID: 3426570398856403243}
+  - {fileID: 5701789228545558096}
+  - {fileID: 1738374494849739802}
+  - {fileID: 1250089388978137415}
+  - {fileID: 4349093223520215300}
+  - {fileID: 495741845439420041}
+  - {fileID: 5014262150136690491}
+  - {fileID: 475517579263810923}
+  - {fileID: 3227721816482122942}
+  - {fileID: 636575171987175132}
+  - {fileID: 2771907197410657331}
+  - {fileID: 2073990481946966366}
+  - {fileID: 2014071091790198714}
+  - {fileID: 2338221519296730011}
+  - {fileID: 236883360020526794}
+  - {fileID: 4829059085111359168}
+  - {fileID: 2089355660259424963}
+  - {fileID: 466189935267685224}
+  - {fileID: 1032096473578540282}
+  - {fileID: 5978027936986469822}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &550731573387677209
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 78.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (20)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &1250089388978137415 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 550731573387677209}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &721494275437452701
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 31.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -65.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (33)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2089355660259424963 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 721494275437452701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &735750873432907264
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 101.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -61.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (28)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2073990481946966366 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 735750873432907264}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &868404946080797703
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -15.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &1941213536655848281 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 868404946080797703}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &940909425140568292
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 93.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -61.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (29)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2014071091790198714 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 940909425140568292}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1072508426258844484
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 39.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -20.42
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (19)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &1738374494849739802 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1072508426258844484}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1160970253126939095
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 90.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (22)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &495741845439420041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1160970253126939095}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1181282752962673205
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 62.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -45.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (24)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &475517579263810923 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1181282752962673205}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1190533156133241910
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22.549824
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -77.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (34)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &466189935267685224 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1190533156133241910}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1563935403325706644
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 46.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -73.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (31)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &236883360020526794 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1563935403325706644}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1778671825456114596
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 17.549824
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -77.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (35)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &1032096473578540282 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 1778671825456114596}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2173043310820282754
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 78.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -41.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (26)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &636575171987175132 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 2173043310820282754}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2940532929125280826
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -15.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &4482064322767506276 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 2940532929125280826}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3073345973580236378
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 84.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (21)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &4349093223520215300 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 3073345973580236378}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3497722647479411565
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 109.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -61.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (27)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2771907197410657331 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 3497722647479411565}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3558784829348266817
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2854988790785762335 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 3558784829348266817}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3931267313294161093
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 58.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -73.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (30)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &2338221519296730011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 3931267313294161093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4081335059681715660
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -33.45018
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -40.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (10)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &3341233606993805970 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4081335059681715660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4138875405936361077
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 16.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -33.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (17)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &3426570398856403243 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4138875405936361077}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4194690992272157664
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 69.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -41.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (25)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &3227721816482122942 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4194690992272157664}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4279745477339330523
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -15.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &3285682732985651333 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4279745477339330523}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4330131596095306550
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -15.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &3092307601139899496 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4330131596095306550}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4903182373084672736
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.549824
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -77.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (36)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5978027936986469822 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 4903182373084672736}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5043467377597886701
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -40.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -44.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (12)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5980881479480481715 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 5043467377597886701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5051973023416442541
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -33.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (15)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5828102590718310899 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 5051973023416442541}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5241505207138954871
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -15.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &6791485312523241769 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 5241505207138954871}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5962375288210526957
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -18.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -20.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &4918843816003286451 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 5962375288210526957}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6011071869356003429
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 62.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -41.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (23)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5014262150136690491 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 6011071869356003429}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6195230671136674206
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 38.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -69.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (32)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &4829059085111359168 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 6195230671136674206}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6475456941798777102
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 39.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -27.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (18)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5701789228545558096 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 6475456941798777102}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6497450486457396898
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -33.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (13)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5536672257451018748 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 6497450486457396898}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6777066826663799907
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &5256079550919117629 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 6777066826663799907}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7327075151487312267
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.54982
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -33.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (16)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &8309883311705392853 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 7327075151487312267}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7655611485891098105
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -24.47
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -20.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &8990188480217469607 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 7655611485891098105}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8362419693051900017
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -30.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -20.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &7129456286572042031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 8362419693051900017}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8384110964157937598
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.5498202
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -33.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (14)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &7108925826947404000 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 8384110964157937598}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8646074482709820696
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2029724208322937628}
+    m_Modifications:
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -33.45018
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -44.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077416323254869163, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+      propertyPath: m_Name
+      value: CollapsingPlatformCatwalk (11)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+--- !u!4 &6989767153560277574 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1656659319721797470, guid: f3ce32531cc28e64bada57d40c09df22, type: 3}
+  m_PrefabInstance: {fileID: 8646074482709820696}
+  m_PrefabAsset: {fileID: 0}
